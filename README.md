@@ -53,7 +53,3 @@ Messa in servizio completa, controllo automatico di luce e ventilazione, interfa
 ## Licenza e diritti
 
 © 2026 GreenAlchemyLab. **Tutti i diritti riservati.** Il contenuto di questa pagina non è concesso in licenza per la riproduzione commerciale. I nomi **DemetraBox** e **GreenAlchemyLab** sono marchi del progetto.
-
-## Contatti
-
-Instagram: _@tuo_handle_ · Email: _tua@email_
